@@ -1,0 +1,10 @@
+.gold-nav a.banda-current,
+#bc-menu a.banda-current {
+  color: var(--gold, #d4a529) !important;
+}
+.gold-nav a.banda-current {
+  text-decoration: underline;
+  text-decoration-color: var(--gold, #d4a529);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 7px;
+}
